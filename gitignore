@@ -1,0 +1,23 @@
+﻿# Node / JS
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next / Expo build
+.next/
+.expo/
+.expo-shared/
+dist/
+build/
+
+# VSCode, OS
+.vscode/
+.DS_Store
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Mac/Windows
+Thumbs.db
